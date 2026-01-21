@@ -72,7 +72,7 @@ const ElectronicsMobile = () => {
       <section className="px-4">
         <div className="mx-auto w-full max-w-[344px]">
           <Image
-            src="/image/Vector7.svg"
+            src="/Image/Vector7.svg"
             alt="electronics"
             width={960}
             height={320}

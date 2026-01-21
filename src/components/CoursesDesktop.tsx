@@ -152,7 +152,7 @@ const CoursesDesktop = () => {
                 onClick={() => handleCourseClick(courses[0])}
               >
                 <div className="w-20 h-20 mb-4 flex items-center justify-center">
-                  <Image src="Image/c.svg" alt="C++ Logo" width={60} height={60} className="w-full h-full object-contain" />
+                  <Image src="/Image/c.svg" alt="C++ Logo" width={60} height={60} className="w-full h-full object-contain" />
                 </div>
                 <h3 className="text-white text-xl font-light mb-4">C++ for Raspberry Pi</h3>
                 <p className="text-[#9F9F9F] text-xs mb-8 max-w-3xl">10 Lessons | 50KD per course</p>
@@ -173,7 +173,7 @@ const CoursesDesktop = () => {
                 onClick={() => handleCourseClick(courses[1])}
               >
                 <div className="w-20 h-20 mb-4 flex items-center justify-center">
-                  <Image src="Image/python.svg" alt="Python Logo" width={60} height={60} className="w-full h-full object-contain" />
+                  <Image src="/Image/python.svg" alt="Python Logo" width={60} height={60} className="w-full h-full object-contain" />
                 </div>
                 <h3 className="text-white text-xl font-light mb-4">Python for Raspberry Pi</h3>
                 <p className="text-[#9F9F9F] text-xs mb-8 max-w-3xl">10 Lessons | 50KD per course</p>
@@ -194,7 +194,7 @@ const CoursesDesktop = () => {
                 onClick={() => handleCourseClick(courses[2])}
               >
                 <div className="w-20 h-20 mb-4 flex items-center justify-center">
-                  <Image src="Image/raspberry.svg" alt="Raspberry Pi Logo" width={60} height={60} className="w-full h-full object-contain" />
+                  <Image src="/Image/raspberry.svg" alt="Raspberry Pi Logo" width={60} height={60} className="w-full h-full object-contain" />
                 </div>
                 <h3 className="text-white text-xl font-light mb-4">Raspberry Pi Core</h3>
                 <p className="text-[#9F9F9F] text-xs mb-8 max-w-3xl">10 Lessons | 50KD per course</p>
@@ -233,7 +233,7 @@ const CoursesDesktop = () => {
                 onClick={() => handleCourseClick(courses[3])}
               >
                 <div className="w-20 h-20 mb-4 flex items-center justify-center">
-                  <Image src="Image/raspberry.svg" alt="Raspberry Pi Logo" width={60} height={60} className="w-full h-full object-contain" />
+                  <Image src="/Image/raspberry.svg" alt="Raspberry Pi Logo" width={60} height={60} className="w-full h-full object-contain" />
                 </div>
                 <h3 className="text-white text-xl font-light mb-4">Raspberry Pi for Smart Systems & IoT</h3>
                 <p className="text-[#9F9F9F] text-xs mb-8 max-w-3xl">10 Lessons | 50KD per course</p>
@@ -254,7 +254,7 @@ const CoursesDesktop = () => {
                 onClick={() => handleCourseClick(courses[4])}
               >
                 <div className="w-20 h-20 mb-4 flex items-center justify-center">
-                  <Image src="Image/raspberry.svg" alt="Raspberry Pi Logo" width={60} height={60} className="w-full h-full object-contain" />
+                  <Image src="/Image/raspberry.svg" alt="Raspberry Pi Logo" width={60} height={60} className="w-full h-full object-contain" />
                 </div>
                 <h3 className="text-white text-xl font-light mb-4">Raspberry Pi for Computer Vision & AI</h3>
                 <p className="text-[#9F9F9F] text-xs mb-8 max-w-3xl">10 Lessons | 50KD per course</p>
@@ -275,7 +275,7 @@ const CoursesDesktop = () => {
                 onClick={() => handleCourseClick(courses[5])}
               >
                 <div className="w-20 h-20 mb-4 flex items-center justify-center">
-                  <Image src="Image/raspberry.svg" alt="Raspberry Pi Logo" width={60} height={60} className="w-full h-full object-contain" />
+                  <Image src="/Image/raspberry.svg" alt="Raspberry Pi Logo" width={60} height={60} className="w-full h-full object-contain" />
                 </div>
                 <h3 className="text-white text-xl font-light mb-4">Raspberry Pi for Human-Computer Interaction</h3>
                 <p className="text-[#9F9F9F] text-xs mb-8 max-w-3xl">10 Lessons | 50KD per course</p>
@@ -364,7 +364,7 @@ const CoursesDesktop = () => {
             <div className="flex gap-8 justify-center items-center">
               <div className="w-1/2 h-80 rounded-lg p-4">
                 <div className="w-20 h-20 border border-[#5e5b5bce] p-4">
-                  <Image src="/image/meteor-robot.svg" alt="courses" width={120} height={120} className="w-10 h-30 object-cover" />
+                  <Image src="/Image/meteor-robot.svg" alt="courses" width={120} height={120} className="w-10 h-30 object-cover" />
                 </div>
                 <div className="flex items-center border border-[#5e5b5bce] p-4">
                   <h1 className="text-white text-base font-bold">
@@ -394,7 +394,7 @@ const CoursesDesktop = () => {
               </div>
               <div className="w-1/2 h-80 rounded-lg p-4">
                 <div className="w-20 h-20 border border-[#5e5b5bce] p-4">
-                  <Image src="/image/meteor-robot.svg" alt="courses" width={120} height={120} className="w-10 h-30 object-cover" />
+                  <Image src="/Image/meteor-robot.svg" alt="courses" width={120} height={120} className="w-10 h-30 object-cover" />
                 </div>
                 <div className="flex items-center border border-[#5e5b5bce] p-4">
                   <h1 className="text-white text-base font-bold">
@@ -439,7 +439,7 @@ const CoursesDesktop = () => {
         </div>
         <div className="flex justify-center items-center gap-9">
           <div className=" border border-[#9f9f9f4d] justify-center w-full max-w-[350px] h-[550px]">
-            <Image src="/image/Bakel1.svg" alt="courses" width={120} height={120} className="w-[270px] h-[270px] object-contain ml-[-5px] mt-[5px]" priority />
+            <Image src="/Image/Bakel1.svg" alt="courses" width={120} height={120} className="w-[270px] h-[270px] object-contain ml-[-5px] mt-[5px]" priority />
             <div className="ml-10 mt-8">
               <h1 className="text-white text-2xl font-bold">Bakel Bakel</h1>
               <div className="text-[#9F9F9F] mt-4 text-sm font-light">
@@ -459,7 +459,7 @@ const CoursesDesktop = () => {
             </div>
           </div>
           <div className="border border-[#9f9f9f4d] justify-center w-full max-w-[350px] h-[550px]">
-            <Image src="/image/Bakel2.svg" alt="courses" width={300} height={300} className="w-full h-[280px] object-contain mt-[-22px]" priority />
+            <Image src="/Image/Bakel2.svg" alt="courses" width={300} height={300} className="w-full h-[280px] object-contain mt-[-22px]" priority />
             <div className="ml-10 mt-12">
               <h1 className="text-white text-2xl font-bold">Bakel Bakel</h1>
               <div className="text-[#9F9F9F] mt-4 text-sm font-light">

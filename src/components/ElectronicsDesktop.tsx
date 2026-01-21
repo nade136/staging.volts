@@ -35,7 +35,7 @@ const ElectronicsDesktop = () => {
     <main className="min-h-screen bg-black pt-10">
       <section className="py-20 relative">
         <div className="w-full mx-auto relative">
-          <Image src="/image/Vector7.svg" alt="electronics" width={1000} height={1000} className="w-full h-full object-cover" />
+          <Image src="/Image/Vector7.svg" alt="electronics" width={1000} height={1000} className="w-full h-full object-cover" />
         </div>
         <div className="w-[1131px] h-[80px] top-[369px] mx-auto left-[124px] absolute  z-10">
           <div className="flex gap-20 items-center mt-8 ml-10">
@@ -49,11 +49,11 @@ const ElectronicsDesktop = () => {
             </div>
             <div className="flex items-center gap-8 ml-4">
               <div className="flex flex-col items-center">
-                <Image src="/image/elements.svg" alt="python" width={30} height={30} className="" />
+                <Image src="/Image/elements.svg" alt="python" width={30} height={30} className="" />
                 <span className="text-[#9F9F9F] text-[8px] mt-1">Elements</span>
               </div>
               <div className="flex flex-col items-center">
-                <Image src="/image/animoji.svg" alt="electronics" width={30} height={30} className="" />
+                <Image src="/Image/animoji.svg" alt="electronics" width={30} height={30} className="" />
                 <span className="text-[#9F9F9F] text-[8px] mt-1">Animoji</span>
               </div>
             </div>
