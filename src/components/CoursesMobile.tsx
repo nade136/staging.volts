@@ -4,6 +4,7 @@ import Image from "next/image";
 import { Mail, User, Phone } from "lucide-react";
 import { useState } from "react";
 import { CoursePopup } from "@/components";
+import { motion, useReducedMotion } from "framer-motion";
 
 type Course = {
   id: string;
@@ -32,6 +33,7 @@ type FullCourse = Required<Omit<Course, "image">> & {
 };
 
 const CoursesMobile = () => {
+  const reduce = useReducedMotion();
   const [selectedCourse, setSelectedCourse] = useState<FullCourse | null>(null);
   const [isPopupOpen, setIsPopupOpen] = useState(false);
 
@@ -65,7 +67,13 @@ const CoursesMobile = () => {
   ];
 
   const Card = ({ c }: { c: Course }) => (
-    <div className="border border-[#9f9f9f4d] rounded-md p-4 bg-[#0b0b0b]">
+    <motion.div
+      className="border border-[#9f9f9f4d] rounded-md p-4 bg-[#0b0b0b]"
+      initial={reduce ? false : { opacity: 0, y: 12 }}
+      whileInView={reduce ? undefined : { opacity: 1, y: 0 }}
+      viewport={{ once: true, amount: 0.2 }}
+      transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+    >
       <div className="flex items-stretch gap-3">
         <div className="w-[64px] h-[64px] rounded-md overflow-hidden shrink-0 bg-black/40 flex items-center justify-center">
           <Image src={c.image} alt={c.title} width={64} height={64} className="w-12 h-12 object-contain" />
@@ -73,22 +81,41 @@ const CoursesMobile = () => {
         <div className="flex-1">
           <h3 className="text-white text-base font-semibold">{c.title}</h3>
           <p className="text-[#9F9F9F] text-xs mt-1">{c.lessons} Lessons | {c.price} per course</p>
-          <button className="mt-3 inline-flex items-center gap-2 text-[#FFC107] font-semibold" onClick={() => open({ ...c, duration: "8 weeks", description: "Course details", rating: 4.8, students: 1000, instructor: "", level: "", language: "English" })}>View Course Details</button>
+          <motion.button
+            whileHover={reduce ? undefined : { scale: 1.02 }}
+            whileTap={reduce ? undefined : { scale: 0.98 }}
+            className="mt-3 inline-flex items-center gap-2 text-[#FFC107] font-semibold"
+            onClick={() => open({ ...c, duration: "8 weeks", description: "Course details", rating: 4.8, students: 1000, instructor: "", level: "", language: "English" })}
+          >
+            View Course Details
+          </motion.button>
         </div>
       </div>
-    </div>
+    </motion.div>
   );
 
   return (
     <main className="min-h-screen bg-black pt-10 pb-16 overflow-x-hidden">
       <section className="px-4">
-        <div className="mx-auto w-full max-w-[344px] text-center">
+        <motion.div
+          className="mx-auto w-full max-w-[344px] text-center"
+          initial={reduce ? false : { opacity: 0, y: 16 }}
+          whileInView={reduce ? undefined : { opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+        >
           <h1 className="text-white text-2xl font-bold leading-snug">Gain Comprehensive knowledge from our courses</h1>
-        </div>
+        </motion.div>
       </section>
 
       <section className="px-4 mt-6">
-        <div className="mx-auto w-full max-w-[344px]">
+        <motion.div
+          className="mx-auto w-full max-w-[344px]"
+          initial={reduce ? false : { opacity: 0, y: 16 }}
+          whileInView={reduce ? undefined : { opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+        >
           <h2 className="text-white text-lg font-bold">Beginner Raspberry courses</h2>
           <p className="text-[#9F9F9F] text-sm mt-2">Our beginner-friendly tutorials cover a range of courses that will give you a firm foundation in Robotics Engineering.</p>
           <div className="mt-4 space-y-4">
@@ -96,7 +123,7 @@ const CoursesMobile = () => {
             <Card c={courses[1]} />
             <Card c={courses[2]} />
           </div>
-        </div>
+        </motion.div>
       </section>
 
       <section className="px-4 mt-6">
@@ -116,7 +143,13 @@ const CoursesMobile = () => {
       </section>
 
       <section className="px-4 mt-8">
-        <div className="mx-auto w-full max-w-[344px]">
+        <motion.div
+          className="mx-auto w-full max-w-[344px]"
+          initial={reduce ? false : { opacity: 0, y: 16 }}
+          whileInView={reduce ? undefined : { opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+        >
           <h2 className="text-white text-lg font-bold">Advanced Raspberry Pi courses</h2>
           <p className="text-[#9F9F9F] text-sm mt-2">Get solid cover and gather intense knowledge that would give you a strong edge in the Robotics Industry.</p>
           <div className="mt-4 space-y-4">
@@ -124,7 +157,7 @@ const CoursesMobile = () => {
             <Card c={courses[4]} />
             <Card c={courses[5]} />
           </div>
-        </div>
+        </motion.div>
       </section>
 
       <section className="px-4 mt-10">
@@ -177,7 +210,13 @@ const CoursesMobile = () => {
       </section>
 
       <section className="px-4 mt-8 mb-12">
-        <div className="mx-auto w-full max-w-[344px]">
+        <motion.div
+          className="mx-auto w-full max-w-[344px]"
+          initial={reduce ? false : { opacity: 0, y: 16 }}
+          whileInView={reduce ? undefined : { opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.2 }}
+          transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
+        >
           <div className="border border-[#9f9f9f4d] rounded-md p-4">
             <h3 className="text-white text-sm font-semibold">BEGINNER BUNDLE <span className="text-[#9F9F9F]">(Get the entire bundle for 120KD)</span></h3>
             <ul className="mt-3 space-y-2 text-[#d6d6d6] text-sm">
@@ -193,9 +232,9 @@ const CoursesMobile = () => {
               <li>Raspberry Pi for Computer vision & AI</li>
               <li>Raspberry Pi for Human Computer Interaction</li>
             </ul>
-            <button className="mt-4 w-full bg-[#FFC107] text-black font-semibold py-3 rounded-md">Send Registration Details</button>
+            <motion.button whileHover={reduce ? undefined : { scale: 1.02 }} whileTap={reduce ? undefined : { scale: 0.98 }} className="mt-4 w-full bg-[#FFC107] text-black font-semibold py-3 rounded-md">Send Registration Details</motion.button>
           </div>
-        </div>
+        </motion.div>
       </section>
 
       <CoursePopup isOpen={isPopupOpen} onClose={close} course={selectedCourse} />
