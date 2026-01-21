@@ -24,7 +24,7 @@ const Navigation = () => {
             />
           </Link>
           <div className="hidden md:flex gap-14 items-center space-x-8">
-            <a
+            <Link
               href="/courses"
               className={`relative pb-2 transition-colors ${isActive("/courses") ? "text-yellow-400 font-semibold" : "text-gray-300 hover:text-white"}`}
             >
@@ -32,8 +32,8 @@ const Navigation = () => {
               {isActive("/courses") && (
                 <span className="pointer-events-none absolute left-1/2 -translate-x-1/2 -bottom-2 h-1.5 w-14 rounded-full bg-yellow-400 ring-4 ring-cyan-400/40" />
               )}
-            </a>
-            <a
+            </Link>
+            <Link
               href="/electronics"
               className={`relative pb-2 transition-colors ${isActive("/electronics") ? "text-yellow-400 font-semibold" : "text-gray-300 hover:text-white"}`}
             >
@@ -41,7 +41,7 @@ const Navigation = () => {
               {isActive("/electronics") && (
                 <span className="pointer-events-none absolute left-1/2 -translate-x-1/2 -bottom-2 h-1.5 w-14 rounded-full bg-yellow-400 ring-4 ring-cyan-400/40" />
               )}
-            </a>
+            </Link>
             <a
               href="#services"
               className="text-gray-300 hover:text-white transition-colors pb-2"
@@ -104,7 +104,7 @@ const Navigation = () => {
         >
           <div className="max-w-[1230px] mx-auto px-8 py-4">
             <div className="flex flex-col gap-2">
-              <a
+              <Link
                 href="/courses"
                 className={`relative px-2 py-2 transition-colors ${isActive("/courses") ? "text-yellow-400 font-semibold" : "text-gray-300 hover:text-white"}`}
               >
@@ -112,8 +112,8 @@ const Navigation = () => {
                 {isActive("/courses") && (
                   <span className="pointer-events-none absolute left-1/2 -translate-x-1/2 -bottom-1 h-1.5 w-14 rounded-full bg-yellow-400 ring-4 ring-cyan-400/40" />
                 )}
-              </a>
-              <a
+              </Link>
+              <Link
                 href="/electronics"
                 className={`relative px-2 py-2 transition-colors ${isActive("/electronics") ? "text-yellow-400 font-semibold" : "text-gray-300 hover:text-white"}`}
               >
@@ -121,7 +121,7 @@ const Navigation = () => {
                 {isActive("/electronics") && (
                   <span className="pointer-events-none absolute left-1/2 -translate-x-1/2 -bottom-1 h-1.5 w-14 rounded-full bg-yellow-400 ring-4 ring-cyan-400/40" />
                 )}
-              </a>
+              </Link>
               <a href="#services" className="px-2 py-2 text-gray-300 hover:text-white">Services</a>
               <a href="#contact" className="mt-2 relative inline-flex items-center justify-center h-11 px-8 text-white font-semibold">
                 <span className="relative z-10">Get in Touch</span>
