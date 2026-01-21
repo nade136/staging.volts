@@ -1,4 +1,4 @@
-import { Hero } from "@/components";
+import { Footer, Hero } from "@/components";
 import { Navigation } from "@/components";
 
 export default function Home() {
@@ -9,7 +9,7 @@ export default function Home() {
       <main className="min-h-screen bg-gray-900">
         <Hero />
 
-        {/* <Footer /> */}
+        <Footer />
       </main>
     </>
   );

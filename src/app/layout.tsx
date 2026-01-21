@@ -7,6 +7,11 @@ const inter = Inter({ subsets: ["latin"] });
 export const metadata: Metadata = {
   title: "Volts Technologies",
   description: "Building the Future with Robotics, Education & Innovation",
+  icons: {
+    icon: "/Image/VoltsLogo.svg",
+    shortcut: "/Image/VoltsLogo.svg",
+    apple: "/Image/VoltsLogo.svg",
+  },
 };
 
 export default function RootLayout({
@@ -20,4 +25,3 @@ export default function RootLayout({
     </html>
   );
 }
-

@@ -1,14 +1,17 @@
+import FooterDesktop from "./FooterDesktop";
+import FooterMobile from "./FooterMobile";
+
 const Footer = () => {
   return (
-    <footer className="bg-black border-t border-[#9F9F9F] py-12">
-      <div className="max-w-[1230px] mx-auto px-8">
-        <div className="text-center text-gray-400">
-          <p>&copy; 2024 Volts Technologies. All rights reserved.</p>
-        </div>
+    <>
+      <div className="block md:hidden">
+        <FooterMobile />
+     </div>
+      <div className="hidden md:block">
+        <FooterDesktop />
       </div>
-    </footer>
+    </>
   );
 };
 
 export default Footer;
-

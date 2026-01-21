@@ -1,4 +1,12 @@
 export { default as Navigation } from "./Navigation";
 export { default as Hero } from "./Hero";
 export { default as Footer } from "./Footer";
-
+export { default as Courses } from "./Courses";
+export { CategorySidebar } from "./CategorySidebar";
+export { ProductCard } from "./ProductCard";
+export { ProductGrid } from "./ProductGrid";
+export { Pagination } from "./Pagination";
+export { Recommendations } from "./Recommendations";
+export { CoursePopup } from "./CoursePopup";
+export { default as Electronics } from "./Electronics";
+export { default as ElectronicsProductDetails } from "./ElectronicsProductDetails";
